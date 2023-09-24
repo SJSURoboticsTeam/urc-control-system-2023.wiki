@@ -17,9 +17,9 @@
 ## Libhal
 1. Goto the following link and follow the steps it tells you to: https://libhal.github.io/2.2/getting_started/
 ## Clone Mission Control Repo
-1. Goto the same directory that you urc-control-systems repo is installed in and run the following command: ```git clone https://github.com/SJSURoboticsTeam/joystick-serial-prototype-2022.git```
+1. Goto the same directory that you urc-control-systems repo is installed in and run the following command ```git clone https://github.com/SJSURoboticsTeam/joystick-serial-prototype-2022.git```
 2. Open up powershell as admin and run the following commands ```choco install nodejs.install```
 3. restart your powershell or terminal and type the following command ```npm install react-scripts```
-4. To run it just type ```npm start```
+4. To run it, run the following commands ```npm start```
 # Linux
 
