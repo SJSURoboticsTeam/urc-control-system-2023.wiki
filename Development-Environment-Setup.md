@@ -29,6 +29,10 @@
 # Linux
 ## Install Git
 * This should be preinstalled
+* If it isn't installed then run the following command
+```
+sudo apt install git
+```
 ## Download VSCode
 * To do so run the following commands 
 ```
