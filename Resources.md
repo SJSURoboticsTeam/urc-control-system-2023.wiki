@@ -8,7 +8,8 @@
 - [Why header files](https://www.youtube.com/watch?v=tOQZlD-0Scc)
 
 ## Embedded Stuff
+- [I2C](https://www.i2c-bus.org/)
 - [SPI](https://www.youtube.com/watch?v=MCi7dCBhVpQ&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=16)
-- [Building a Computer from 6502 microprocessor](https://www.youtube.com/playlist?list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH)
 - [UART](https://www.youtube.com/watch?v=zsERDRM1oy8)
+- [Building a Computer from 6502 microprocessor](https://www.youtube.com/playlist?list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH)
 
