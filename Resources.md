@@ -13,3 +13,5 @@
 - [UART](https://www.youtube.com/watch?v=zsERDRM1oy8)
 - [Building a Computer from 6502 microprocessor](https://www.youtube.com/playlist?list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH)
 
+## Git: 
+- [Version Control: Git](https://git-scm.com/book/en/v2)
