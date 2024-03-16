@@ -1,7 +1,8 @@
 ## LPC4078 Drawing
 _Updated: 16Mar24_
+`![](https://image-pro.easyeda.com/pullimages/670b0be450774203ae7fb81094ded5e1.webp)`
 
-https://oshwlab.com/sjsu-cmpe-pcbs/lpc4078-micromod
+Reference: https://oshwlab.com/sjsu-cmpe-pcbs/lpc4078-micromod
 
 ## Pin Mapping
 _Updated: 16Mar24_
