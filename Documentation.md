@@ -1,3 +1,7 @@
+## LPC4078 Drawing
+_Updated: 16Mar24_
+https://oshwlab.com/sjsu-cmpe-pcbs/lpc4078-micromod
+
 ## Pin Mapping
 _Updated: 16Mar24_
 * G00 - Port 1, Pin 15
