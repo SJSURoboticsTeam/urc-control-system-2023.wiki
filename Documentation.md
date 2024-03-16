@@ -1,4 +1,5 @@
 ## Pin Mapping
+_Updated: 16Mar24_
 * G0  - Port 1, Pin 15
 * G1  - Port 1, Pin 23
 * G2  - Port 1, Pin 22
