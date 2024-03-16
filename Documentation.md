@@ -12,6 +12,7 @@ _Updated: 16Mar24_
 * G09 - Port 1, Pin 9
 * G10 - Port 1, Pin 10
 * G11 - Port 2, Pin 3
+
 Reference: https://github.com/libhal/libhal-micromod/blob/main/src/lpc4078.cpp
 
 
