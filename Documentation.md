@@ -1,0 +1,1 @@
+[Pin Mapping](https://github.com/libhal/libhal-micromod/blob/main/src/lpc4078.cpp)
