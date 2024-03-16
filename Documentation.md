@@ -1,6 +1,6 @@
 ## LPC4078 Drawing
 _Updated: 16Mar24_
-![image](https://github.com/SJSURoboticsTeam/urc-control-system-2023/assets/146324345/aee86bef-c977-4761-a53a-ea4e95210245)
+![image](https://github.com/SJSURoboticsTeam/urc-control-system-2023/assets/146324345/32b93d38-2efa-4949-9a1a-68ebb2e9e34f)
 
 Reference: https://oshwlab.com/sjsu-cmpe-pcbs/lpc4078-micromod
 
