@@ -1,4 +1,4 @@
-## LPC4078 Drawing
+## [LPC4078 Drawing](https://oshwlab.com/sjsu-cmpe-pcbs/lpc4078-micromod)
 _Updated: 16Mar24_
 
 https://oshwlab.com/sjsu-cmpe-pcbs/lpc4078-micromod
