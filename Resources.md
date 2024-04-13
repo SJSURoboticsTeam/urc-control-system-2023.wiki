@@ -10,6 +10,7 @@
 ## Java vs. C++
 - [Moving from Java to C++](https://horstmann.com/ccj2/ccjapp3.html#:~:text=The%20major%20difference%20between%20Java,constructing%20objects%20in%20C%2B%2B.)
 - [Comparison of Syntax](https://en.wikipedia.org/wiki/Comparison_of_Java_and_C%2B%2B#Syntax)
+- [C++ References & Pointers](https://www.learncpp.com/cpp-tutorial/introduction-to-compound-data-types/)
 
 ## Embedded Stuff
 - [I2C](https://www.i2c-bus.org/)
