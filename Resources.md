@@ -1,7 +1,3 @@
-## Java vs. C++
-- [Moving from Java to C++](https://horstmann.com/ccj2/ccjapp3.html#:~:text=The%20major%20difference%20between%20Java,constructing%20objects%20in%20C%2B%2B.)
-- [Comparison of Syntax](https://en.wikipedia.org/wiki/Comparison_of_Java_and_C%2B%2B#Syntax)
-
 ## Understanding Computer
 - [Memory Issues](https://www.youtube.com/playlist?list=PL9IEJIKnBJjGAINguks7wyq7TAnHOZGRl)
 - [How does a Computer Work](https://www.youtube.com/playlist?list=PLFt_AvWsXl0dPhqVsKt1Ni_46ARyiCGSq)
@@ -10,6 +6,10 @@
 - The best place to start from basics would be: [learncpp.com](https://www.learncpp.com/)
 - Youtube Channel for all things C++ it goes from the basics and goes over all the main things that C++ offers: [Cherno](https://www.youtube.com/playlist?list=PLlrATfBNZ98dudnM48yfGUldqGD0S4FFb)
 - [Why header files](https://www.youtube.com/watch?v=tOQZlD-0Scc)
+
+## Java vs. C++
+- [Moving from Java to C++](https://horstmann.com/ccj2/ccjapp3.html#:~:text=The%20major%20difference%20between%20Java,constructing%20objects%20in%20C%2B%2B.)
+- [Comparison of Syntax](https://en.wikipedia.org/wiki/Comparison_of_Java_and_C%2B%2B#Syntax)
 
 ## Embedded Stuff
 - [I2C](https://www.i2c-bus.org/)
