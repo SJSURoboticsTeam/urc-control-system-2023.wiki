@@ -1,3 +1,6 @@
+## Moving from Java to C++
+- [Moving from Java to C++](https://horstmann.com/ccj2/ccjapp3.html#:~:text=The%20major%20difference%20between%20Java,constructing%20objects%20in%20C%2B%2B.)
+
 ## Understanding Computer
 - [Memory Issues](https://www.youtube.com/playlist?list=PL9IEJIKnBJjGAINguks7wyq7TAnHOZGRl)
 - [How does a Computer Work](https://www.youtube.com/playlist?list=PLFt_AvWsXl0dPhqVsKt1Ni_46ARyiCGSq)
