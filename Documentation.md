@@ -22,7 +22,7 @@ _Updated: 16Mar24_
 
 Reference: https://github.com/libhal/libhal-micromod/blob/main/src/lpc4078.cpp
 
-## Can to lpc4080 can router
+## Can to lpc4080 Can Router
 Rx goes to CanRX
 TX goes to CanTX
 
