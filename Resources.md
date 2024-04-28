@@ -13,7 +13,7 @@
 - [C++ References & Pointers](https://www.learncpp.com/cpp-tutorial/introduction-to-compound-data-types/)
 
 ## Embedded Stuff
-- [Communication Protocols in Embedded Systems] (https://youtube.com/playlist?list=PLbGlpmZLQWJceYTFXwBjYnUNN2vyVKYNA&si=f8yhCjurpSBC0gBG)
+- [Communication Protocols in Embedded Systems](https://youtube.com/playlist?list=PLbGlpmZLQWJceYTFXwBjYnUNN2vyVKYNA&si=f8yhCjurpSBC0gBG)
 - [I2C](https://www.i2c-bus.org/)
 - [SPI](https://www.youtube.com/watch?v=MCi7dCBhVpQ&list=PLowKtXNTBypFbtuVMUVXNR0z1mu7dp7eH&index=16)
 - [UART](https://www.youtube.com/watch?v=zsERDRM1oy8)
